@@ -1,0 +1,6 @@
+# Adsgram Ad Block IDs
+# Rewarded Ad Block ID (user clicks button to watch, earns +200 pts)
+REWARD_BLOCK_ID=32231
+
+# Interstitial Ad Block ID (auto-show every 30s, must use int- prefix)
+INT_BLOCK_ID=int-32232
